@@ -60,10 +60,12 @@ Untuk “Sedikit Tidur” (0–5 jam) Segitiga dengan:
 Rumusnya:
 
 <img width="442" height="117" alt="image" src="https://github.com/user-attachments/assets/463ae10a-8c92-49cf-b11b-a721af924d75" />
+
 Mahasiswa A tidur 4 jam,
 kita masukin ke rumus bagian turun (karena 4 > 3):
 
 <img width="346" height="37" alt="image" src="https://github.com/user-attachments/assets/95f7a8c7-984a-4ca6-b3ab-da83b57f5002" />
+
 Artinya: tidur 4 jam itu 50% termasuk “sedikit”.
 
 D. Kesimpulan
