@@ -205,3 +205,49 @@ Sistem menyimpulkan Mahasiswa A mengalami stres tinggi dan merekomendasikan:
 
 CBR meniru cara manusia belajar dari pengalaman sebelumnya.
 Kelebihannya: makin banyak kasus tersimpan, makin pintar sistemnya.
+
+
+## III. FORWARD CHAINING
+
+Forward chaining atau penalaran maju adalah metode inferensi berbasis aturan (IF–THEN).
+Sistem mulai dari fakta-fakta yang diketahui, lalu menarik kesimpulan baru secara bertahap
+
+# Contoh Kasus
+
+Mahasiswa A memiliki fakta berikut:
+- Sering begadang
+- Menunda tugas
+- Jarang olahraga
+- Terlihat murung
+- Jarang berinteraksi sosial
+
+# Aturan (Rule Base)
+
+1. IF sering begadang AND menunda tugas THEN stres meningkat
+2. IF jarang olahraga OR jarang berinteraksi sosial THEN stres meningkat
+3. IF stres meningkat AND murung THEN stres tinggi
+4. IF stres tinggi THEN sarankan konseling
+
+# Proses Forward Chaining
+
+A. Langkah 1:
+
+Fakta awal: {begadang, menunda tugas, jarang olahraga, murung, jarang interaksi}
+
+B. Langkah 2:
+
+Cocokkan fakta dengan aturan:
+- Rule 1 cocok → tambah fakta baru: stres meningkat
+- Rule 2 cocok → fakta stres meningkat tetap benar
+- Rule 3 cocok (karena “stres meningkat” + “murung”) → tambah fakta baru: stres tinggi
+- Rule 4 cocok (karena stres tinggi) → kesimpulan akhir: sarankan konseling
+
+# Hasil Akhir
+
+Sistem menyimpulkan:
+Mahasiswa A mengalami stres tinggi dan disarankan untuk melakukan konseling atau istirahat psikologis.
+
+# Kesimpulan
+
+Forward chaining bekerja dari bawah ke atas — dari fakta menuju kesimpulan.
+Kelebihannya adalah bisa menjelaskan alur logika kenapa kesimpulan itu muncul.
