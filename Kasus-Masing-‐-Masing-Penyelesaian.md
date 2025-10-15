@@ -15,28 +15,28 @@ Contoh:
 Tidur 4 jam — itu tidak sepenuhnya “sedikit” atau “cukup”, bisa jadi “agak sedikit”.
 Nah, di sinilah logika fuzzy dipakai.
 
-# Konsep Utama
+A.) Konsep Utama
 - Variabel input: data yang kita ukur (jam tidur, jumlah tugas, waktu istirahat)
 - Variabel output: hasil akhir (tingkat stres)
 - Fungsi keanggotaan (membership function): menentukan seberapa besar suatu nilai masuk dalam kategori tertentu
 - Aturan fuzzy (fuzzy rules): bentuknya “IF … THEN …”
 - Defuzzification: mengubah hasil samar menjadi nilai pasti (angka)
 
-# Aturan (Rule Base)
+B.) Aturan (Rule Base)
 1. IF Tidur Sedikit AND Tugas Banyak THEN Stres Tinggi
 2. IF Tidur Cukup AND Tugas Sedang THEN Stres Sedang
 3. IF Tidur Banyak AND Tugas Sedikit THEN Stres Rendah
 4. IF Istirahat Sedikit THEN Stres Tinggi
 5. IF Istirahat Banyak THEN Stres Rendah
 
-# Contoh Kasus
+C.) Contoh Kasus
 Mahasiswa A memiliki:
 - Tidur = 4 jam
 - Tugas = 6
 - Istirahat = 1 jam
 Kita tentukan tingkat stresnya.
 
-# Proses Fuzzy Step by Step
+D.) Proses Fuzzy Step by Step
 
 A. Fuzzification
 
@@ -131,7 +131,7 @@ Di sini hanya satu hasil dominan: (1 x 90) / 1 = 90
 Artinya:
 Mahasiswa A memiliki tingkat stres sekitar 90% (stres tinggi).
 
-# Kesimpulan
+D.) Kesimpulan
 
 Mahasiswa A mengalami stres tinggi karena jam tidur rendah, tugas banyak, dan waktu istirahat sedikit.
 Fuzzy logic bekerja dengan angka samar, tidak langsung “stres/tidak stres”, tapi bertingkat.
@@ -143,15 +143,15 @@ Mirip seperti manusia: “Oh dulu waktu aku stres gara-gara tugas banyak dan tid
 
 CBR meniru cara sistem menyimpan data kasus lama, lalu membandingkan kasus baru dengan yang sudah pernah terjadi.
 
-# Basis Kasus (Data Lama)
+A.) Basis Kasus (Data Lama)
 
 <img width="814" height="185" alt="image" src="https://github.com/user-attachments/assets/3f2c9cf2-b77f-445a-8d1b-70595f426aed" />
 
-# Kasus Baru
+B.) Kasus Baru
 
 Mahasiswa A: Tidur 4 Jam, Tugas 6, Istirahat 1 Jam
 
-# Proses Step-by-Step
+C.) Proses Step-by-Step
 
 A. Retrieve
 
@@ -196,12 +196,12 @@ D. Retain
 
 Simpan kasus Mahasiswa A sebagai pengalaman baru.
 
-# Hasil
+D.) Hasil
 
 Sistem menyimpulkan Mahasiswa A mengalami stres tinggi dan merekomendasikan:
 “Kurangi beban tugas dan istirahat yang cukup.”
 
-# Kesimpulan
+E.) Kesimpulan
 
 CBR meniru cara manusia belajar dari pengalaman sebelumnya.
 Kelebihannya: makin banyak kasus tersimpan, makin pintar sistemnya.
@@ -212,7 +212,7 @@ Kelebihannya: makin banyak kasus tersimpan, makin pintar sistemnya.
 Forward chaining atau penalaran maju adalah metode inferensi berbasis aturan (IF–THEN).
 Sistem mulai dari fakta-fakta yang diketahui, lalu menarik kesimpulan baru secara bertahap
 
-# Contoh Kasus
+A.) Contoh Kasus
 
 Mahasiswa A memiliki fakta berikut:
 - Sering begadang
@@ -221,14 +221,14 @@ Mahasiswa A memiliki fakta berikut:
 - Terlihat murung
 - Jarang berinteraksi sosial
 
-# Aturan (Rule Base)
+B.) Aturan (Rule Base)
 
 1. IF sering begadang AND menunda tugas THEN stres meningkat
 2. IF jarang olahraga OR jarang berinteraksi sosial THEN stres meningkat
 3. IF stres meningkat AND murung THEN stres tinggi
 4. IF stres tinggi THEN sarankan konseling
 
-# Proses Forward Chaining
+C.) Proses Forward Chaining
 
 A. Langkah 1:
 
@@ -242,12 +242,12 @@ Cocokkan fakta dengan aturan:
 - Rule 3 cocok (karena “stres meningkat” + “murung”) → tambah fakta baru: stres tinggi
 - Rule 4 cocok (karena stres tinggi) → kesimpulan akhir: sarankan konseling
 
-# Hasil Akhir
+D.) Hasil Akhir
 
 Sistem menyimpulkan:
 Mahasiswa A mengalami stres tinggi dan disarankan untuk melakukan konseling atau istirahat psikologis.
 
-# Kesimpulan
+E.) Kesimpulan
 
 Forward chaining bekerja dari bawah ke atas — dari fakta menuju kesimpulan.
 Kelebihannya adalah bisa menjelaskan alur logika kenapa kesimpulan itu muncul.
