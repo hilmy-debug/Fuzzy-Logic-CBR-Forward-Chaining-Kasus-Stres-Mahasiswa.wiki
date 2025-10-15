@@ -38,6 +38,7 @@ Kita tentukan tingkat stresnya.
 
 # Proses Fuzzy Step by Step
 
+<img width="717" height="173" alt="image" src="https://github.com/user-attachments/assets/8b3aed64-4d9b-4d56-8d9a-d1aca0830f49" />
 
 
 d. Kesimpulan
