@@ -38,9 +38,32 @@ Kita tentukan tingkat stresnya.
 
 # Proses Fuzzy Step by Step
 
-<img width="717" height="173" alt="image" src="https://github.com/user-attachments/assets/8b3aed64-4d9b-4d56-8d9a-d1aca0830f49" />
+A. Fuzzification
 
+“Mengubah angka nyata menjadi derajat keanggotaan (μ)”
+Jadi dalam logika fuzzy, suatu nilai bisa termasuk ke beberapa kategori sekaligus, tapi dengan tingkat keanggotaan berbeda.
+Kita tentukan dulu fungsi keanggotaan untuk tiap variabel.
 
-d. Kesimpulan
+Contoh fungsi keanggotaan
+Kita tentukan μ (dibaca: “miu”) untuk tiap kategori.
+Kita pakai rumus linear sederhana sesuai bentuk segitiga.
+
+a. Jam Tidur (4 jam)
+Kita ingin buat 3 kategori:
+<img width="585" height="165" alt="image" src="https://github.com/user-attachments/assets/0c39c15f-c5c1-4a60-860d-424793858230" />
+
+Untuk “Sedikit Tidur” (0–5 jam) Segitiga dengan:
+- titik kiri (a) = 0
+- puncak (b) = 3
+- titik kanan (c) = 5
+
+Rumusnya:
+<img width="442" height="117" alt="image" src="https://github.com/user-attachments/assets/463ae10a-8c92-49cf-b11b-a721af924d75" />
+Mahasiswa A tidur 4 jam,
+kita masukin ke rumus bagian turun (karena 4 > 3):
+<img width="346" height="37" alt="image" src="https://github.com/user-attachments/assets/95f7a8c7-984a-4ca6-b3ab-da83b57f5002" />
+Artinya: tidur 4 jam itu 50% termasuk “sedikit”.
+
+D. Kesimpulan
 Mahasiswa A mengalami stres tinggi karena jam tidur rendah, tugas banyak, dan waktu istirahat sedikit.
 Fuzzy logic bekerja dengan angka samar, tidak langsung “stres/tidak stres”, tapi bertingkat.
